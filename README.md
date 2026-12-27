@@ -33,3 +33,5 @@ This theme is an unofficial fan project inspired by *The House in Fata Morgana*,
 
 All character designs, artwork, and aesthetic inspiration belong to NOVECT and illustrator Moyataro. If you enjoy the theme, consider checking out [The House in Fata Morgana on Steam](https://store.steampowered.com/app/303310/The_House_in_Fata_Morgana/) to support the creators.
 
+### Spoiler Warning
+It includes screenshots from the gallery of the game, I do not need to say more.
