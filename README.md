@@ -2,6 +2,8 @@
 
 An Omarchy theme based on *The House in Fata Morgana*.
 
+![Desktop](preview-desktop.jpg)
+
 ![Preview](preview.png)
 
 ## Install
